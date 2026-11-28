@@ -1,0 +1,22 @@
+# KiCad yerel dosyalar / yedekler
+.history/
+*-backups/
+*.bak*
+*.kicad_prl
+fp-info-cache
+~*.lck
+# uretim ara ciktilari (zip icinde var)
+uretim/gerber/
+# generator ara ciktilari (scriptler tutulur)
+__pycache__/
+_generator/pcb/*.kicad_pcb
+_generator/pcb/*.kicad_pro
+_generator/pcb/*.kicad_prl
+_generator/pcb/*.dsn
+_generator/pcb/*.ses
+_generator/pcb/*.json
+_generator/pcb/*.png
+_generator/pcb/*.pdf
+_generator/pcb/*.txt
+_generator/pcb/*.log
+_generator/pcb/*.net

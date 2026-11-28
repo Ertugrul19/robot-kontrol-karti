@@ -1,0 +1,18 @@
+﻿Ref;Deger;Kilif;LCSC (varsa)
+BZ1;Aktif buzzer 5V;Buzzer_12x9.5RM7.6;
+C2;470uF 50V;CP_Radial_D10.0mm_P5.00mm;
+C3;470uF 50V;CP_Radial_D10.0mm_P5.00mm;
+J2;MOTOR A;TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal;
+J3;MOTOR B;TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal;
+J6;S1 IO32 analog (ADC1);PinHeader_1x03_P2.54mm_Vertical;
+J7;S2 IO25;PinHeader_1x03_P2.54mm_Vertical;
+J8;S3 IO26;PinHeader_1x03_P2.54mm_Vertical;
+J9;S4 IO27;PinHeader_1x03_P2.54mm_Vertical;
+J10;S5 IO14;PinHeader_1x03_P2.54mm_Vertical;
+J11;S6 IO12 SERVO/CIKIS;PinHeader_1x03_P2.54mm_Vertical;
+J12;I2C (GND,3V3,SDA,SCL);PinHeader_1x04_P2.54mm_Vertical;
+J13;I2C (GND,3V3,SDA,SCL);PinHeader_1x04_P2.54mm_Vertical;
+J14;UART2 (GND,5V,RX,TX);PinHeader_1x04_P2.54mm_Vertical;
+J15;LED SERIT;PinHeader_1x03_P2.54mm_Vertical;
+JP1;PORT BESLEME 5V|VS|3V3;PinHeader_1x03_P2.54mm_Vertical;
+U5;ESP32 DevKit V1 30-pin;ESP32_DevKit_V1_30pin_THT;

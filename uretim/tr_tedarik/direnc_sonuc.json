@@ -1,0 +1,144 @@
+{
+ "C_470u": [
+  {
+   "id": "4122",
+   "name": "470uF 50V Kondansatör 10x20mm",
+   "price": 7.16,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/470uf50v",
+   "brand": "Lescon"
+  }
+ ],
+ "BZ_5V": [
+  {
+   "id": "538",
+   "name": "12mm Aktif Buzzer 5V - 12V - Devreli",
+   "price": 7.74,
+   "stock": 21226,
+   "available": true,
+   "url": "https://www.direnc.net/12mm-aktif-buzzer-5v-12v-devreli",
+   "brand": "Weidily"
+  }
+ ],
+ "HDR_M40": [
+  {
+   "id": "7761",
+   "name": "1x40 12mm Erkek Header",
+   "price": 4.28,
+   "stock": 2274,
+   "available": true,
+   "url": "https://www.direnc.net/1x40-12mm-erkek-header-1",
+   "brand": "DirencNet"
+  },
+  {
+   "id": "7759",
+   "name": "1x40 19mm Erkek Header",
+   "price": 5.75,
+   "stock": 946,
+   "available": true,
+   "url": "https://www.direnc.net/1x40-19mm-erkek-header",
+   "brand": "DirencNet"
+  },
+  {
+   "id": "7757",
+   "name": "1x40 32mm Erkek Header",
+   "price": 15.3,
+   "stock": 1412,
+   "available": true,
+   "url": "https://www.direnc.net/1x40-32mm-erkek-header",
+   "brand": "DirencNet"
+  },
+  {
+   "id": "7762",
+   "name": "1x40 Precision Erkek Header",
+   "price": 28.15,
+   "stock": 0,
+   "available": false,
+   "url": "https://www.direnc.net/1x40-precision-erkek-header",
+   "brand": "DirencNet"
+  },
+  {
+   "id": "7693",
+   "name": "2mm 1x40 Erkek Header",
+   "price": 4.65,
+   "stock": 0,
+   "available": false,
+   "url": "https://www.direnc.net/2mm-1x40-erkek-header",
+   "brand": "DirencNet"
+  },
+  {
+   "id": "7760",
+   "name": "1x40 15mm Erkek Header",
+   "price": 4,
+   "stock": 0,
+   "available": false,
+   "url": "https://www.direnc.net/1x40-15mm-erkek-header",
+   "brand": "DirencNet"
+  },
+  {
+   "id": "7758",
+   "name": "1x40 23mm Erkek Header",
+   "price": 6.9,
+   "stock": 0,
+   "available": false,
+   "url": "https://www.direnc.net/1x40-23mm-erkek-header",
+   "brand": "DirencNet"
+  },
+  {
+   "id": "7756",
+   "name": "1x40 90C Erkek Header",
+   "price": 2.25,
+   "stock": 0,
+   "available": false,
+   "url": "https://www.direnc.net/1x40-90c-erkek-header",
+   "brand": "DirencNet"
+  },
+  {
+   "id": "7741",
+   "name": "2mm 1x40 90C Erkek Header",
+   "price": 2.39,
+   "stock": 0,
+   "available": false,
+   "url": "https://www.direnc.net/2mm-1x40-90c-erkek-header",
+   "brand": "DirencNet"
+  },
+  {
+   "id": "8060",
+   "name": "1x40 1.27mm Erkek Header",
+   "price": 16.89,
+   "stock": 0,
+   "available": false,
+   "url": "https://www.direnc.net/1x40-127mm-erkek-header",
+   "brand": "DirencNet"
+  }
+ ],
+ "KLEMENS": [
+  {
+   "id": "3697",
+   "name": "2 Pin 0 No 5.08mm Yeşil Klemens",
+   "price": 2.83,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/0-numara-2li-klemens-1",
+   "brand": "Kaifeng / Jinkai"
+  }
+ ],
+ "ESP32": [],
+ "XT60PW": [],
+ "SW_SLIDE": [],
+ "SW_TACT": [],
+ "SHUNT": [],
+ "IND10u": [
+  {
+   "id": "15185",
+   "name": "10uH 12X12 10A - SMD Güç Bobini - SRI1209",
+   "price": 37.66,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/10uh-12x12-10a-smd-guc-bobini-sri1209",
+   "brand": "Core Master"
+  }
+ ],
+ "WS2812": []
+}

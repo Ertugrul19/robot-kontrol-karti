@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "robot_kontrol_karti")(type "KiCad")(uri "${KIPRJMOD}/robot_kontrol_karti.kicad_sym")(options "")(descr "Proje sembolleri"))
+)

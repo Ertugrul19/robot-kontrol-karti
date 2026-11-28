@@ -1,0 +1,157 @@
+{
+ "C_1u": [],
+ "C_100n": [],
+ "C_2u2": [
+  {
+   "id": "12818",
+   "name": "2.2uF 100VDC 10% X7R 1210 SMD Kondansatör",
+   "price": 12.33,
+   "stock": 7,
+   "available": true,
+   "url": "https://www.direnc.net/22uf-50v-10-x7r-1206-smd-kondansator",
+   "brand": "Samsung"
+  },
+  {
+   "id": "13513",
+   "name": "2.2uF 16V 10% x7R 1206 SMD Kondansatör",
+   "price": 4.1,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/22uf-50v-10-x7r-1206-smd-kondansator-13513",
+   "brand": "Samsung"
+  },
+  {
+   "id": "13514",
+   "name": "2.2uF 25V 10% x7R 1206 SMD Kondansatör",
+   "price": 4.88,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/22uf-50v-10-x7r-1206-smd-kondansator-13514",
+   "brand": "Samsung"
+  },
+  {
+   "id": "12744",
+   "name": "2.2uF 50V 10% x7R 1206 SMD Kondansatör",
+   "price": 1.29,
+   "stock": 87,
+   "available": true,
+   "url": "https://www.direnc.net/1uf-25v-10-x7r-1206-smd-kondansator-12744",
+   "brand": "Samsung"
+  }
+ ],
+ "C_6n8": [],
+ "C_39p": [],
+ "C_47u": [
+  {
+   "id": "12819",
+   "name": "4.7uF 50VDC 10% X7R 1210 SMD Kondansatör",
+   "price": 22.64,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/47uf-16v-10-x7r-1206-smd-kondansator-12819",
+   "brand": "Samsung / Yageo"
+  }
+ ],
+ "C_10u50": [
+  {
+   "id": "12820",
+   "name": "10uF 25VDC 10% X7R 1210 SMD Kondansatör",
+   "price": 13.28,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/10uf-25v-10-x7r-1206-smd-kondansator-12820",
+   "brand": "Samsung"
+  }
+ ],
+ "C_10n": [],
+ "D_BZT12": [
+  {
+   "id": "13726",
+   "name": "12V 500mW ±5% SOD123 Zener Diyot",
+   "price": 1.36,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/12v-500mw-5-sod123-zener-diyot",
+   "brand": "Hottech"
+  }
+ ],
+ "D_SMCJ28": [],
+ "D_B560C": [
+  {
+   "id": "17604",
+   "name": "B560C-13-F 5A 60V Schottky Diyot",
+   "price": 16.42,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/b560c-13-f-5a-60v-schottky-diyot",
+   "brand": "Diodes"
+  }
+ ],
+ "D_B5819": [
+  {
+   "id": "7215",
+   "name": "B5819W 1A 40V Schottky Diyot SMD",
+   "price": 2.45,
+   "stock": 7,
+   "available": true,
+   "url": "https://www.direnc.net/b5819w-1a-40v-silicon-signal-diode",
+   "brand": "Hottech"
+  }
+ ],
+ "D_LEDG": [],
+ "D_4148": [
+  {
+   "id": "1253",
+   "name": "1N4148W-HT SMD Diyot - Hottech",
+   "price": 0.39,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/1n4148w-ht-smd-hottech-diyot",
+   "brand": "Hottech"
+  },
+  {
+   "id": "17219",
+   "name": "1N4148WS Sod323 Smd - 150mA 75V Diyot",
+   "price": 1.58,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/1n4148ws-sod323-smd-150ma-75v-diyot",
+   "brand": "Diodes"
+  },
+  {
+   "id": "15403",
+   "name": "1N4148WS Diyot SMD - 150mA 75V",
+   "price": 0.43,
+   "stock": 0,
+   "available": false,
+   "url": "https://www.direnc.net/1n4148ws-diyot-smd-150ma-75v",
+   "brand": "Hottech"
+  }
+ ],
+ "Q_3904": [
+  {
+   "id": "6963",
+   "name": "MMBT3904 Smd Npn Transistör Sot-23",
+   "price": 1.16,
+   "stock": 99999,
+   "available": true,
+   "url": "https://www.direnc.net/mmbt3904-smd-npn-transistor-sot-23",
+   "brand": "Onsemi"
+  }
+ ],
+ "U_TPS": [],
+ "U_AP2112": [],
+ "U_AHCT": [],
+ "RV_3296": [],
+ "R_0805": [
+  {
+   "id": "21743",
+   "name": "0805 Smd Direnç Paketi - 660 Adet",
+   "price": 168.3,
+   "stock": 0,
+   "available": false,
+   "url": "https://www.direnc.net/0805-smd-direnc-paketi-660-adet",
+   "brand": "DirencNet"
+  }
+ ]
+}

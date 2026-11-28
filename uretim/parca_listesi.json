@@ -1,0 +1,592 @@
+[
+ {
+  "value": "1uF 16V",
+  "refs": "C1,C13,C14,C24,C26,C27,C54,C56,C57",
+  "n": 9,
+  "fp": "C_0805_2012Metric",
+  "lcsc": "C28323",
+  "mpn": "CL21B105KBFNNNE",
+  "brand": "Samsung Electro-Mechanics",
+  "desc": "1uF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROH"
+ },
+ {
+  "value": "100nF",
+  "refs": "C4,C7,C10,C15,C16,C17,C18,C19,C21,C25,C51,C55",
+  "n": 12,
+  "fp": "C_0805_2012Metric",
+  "lcsc": "C49678",
+  "mpn": "CC0805KRX7R9BB104",
+  "brand": "YAGEO",
+  "desc": "100nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT R"
+ },
+ {
+  "value": "2.2uF 50V",
+  "refs": "C5,C6",
+  "n": 2,
+  "fp": "C_1206_3216Metric",
+  "lcsc": "C50254",
+  "mpn": "CL31B225KBHNNNE",
+  "brand": "Samsung Electro-Mechanics",
+  "desc": "2.2uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT R"
+ },
+ {
+  "value": "6.8nF",
+  "refs": "C8",
+  "n": 1,
+  "fp": "C_0805_2012Metric",
+  "lcsc": "C1755",
+  "mpn": "0805B682K500NT",
+  "brand": "FH (Guangdong Fenghua Advanced Tech)",
+  "desc": "50V 6.8nF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT R"
+ },
+ {
+  "value": "39pF",
+  "refs": "C9",
+  "n": 1,
+  "fp": "C_0805_2012Metric",
+  "lcsc": "C107117",
+  "mpn": "CC0805JRNPO9BN390",
+  "brand": "YAGEO",
+  "desc": "39pF 50V NP0 ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROH"
+ },
+ {
+  "value": "47uF 10V",
+  "refs": "C11,C12",
+  "n": 2,
+  "fp": "C_1210_3225Metric",
+  "lcsc": "C77101",
+  "mpn": "GRM32ER61C476KE15L",
+  "brand": "Murata Electronics",
+  "desc": "16V 47uF X5R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT RO"
+ },
+ {
+  "value": "10uF 50V",
+  "refs": "C22,C23,C52,C53",
+  "n": 4,
+  "fp": "C_1210_3225Metric",
+  "lcsc": "C337485",
+  "mpn": "UMK325AB7106KM-P",
+  "brand": "Taiyo Yuden",
+  "desc": "10uF 50V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT RO"
+ },
+ {
+  "value": "10nF",
+  "refs": "C28,C58",
+  "n": 2,
+  "fp": "C_0805_2012Metric",
+  "lcsc": "C1710",
+  "mpn": "CL21B103KBANNNC",
+  "brand": "Samsung Electro-Mechanics",
+  "desc": "10nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT RO"
+ },
+ {
+  "value": "BZT52C12",
+  "refs": "D1",
+  "n": 1,
+  "fp": "D_SOD-123",
+  "lcsc": "C12747",
+  "mpn": "LBZT52C12T1G",
+  "brand": "LRC",
+  "desc": "-55℃~+150℃ 1 Independent 100nA 11.4V~12.9V 12V 150Ω 25Ω 500mW SOD-123 "
+ },
+ {
+  "value": "SMCJ28A",
+  "refs": "D2",
+  "n": 1,
+  "fp": "D_SMC",
+  "lcsc": "C135158",
+  "mpn": "SMCJ28A-13-F",
+  "brand": "Diodes Incorporated",
+  "desc": "-55℃~+150℃ 1.5kW@8/20us 28V 33A@8/20us 34.4V 45.4V 5uA TVS Unidirectio"
+ },
+ {
+  "value": "B560C",
+  "refs": "D3",
+  "n": 1,
+  "fp": "D_SMC",
+  "lcsc": "C85100",
+  "mpn": "B560C-13-F",
+  "brand": "Diodes Incorporated",
+  "desc": "-55℃~+150℃ 1 Independent 100A 500uA@60V 5A 60V 700mV@5A SMC(DO-214AB) "
+ },
+ {
+  "value": "B5819W",
+  "refs": "D4",
+  "n": 1,
+  "fp": "D_SOD-123",
+  "lcsc": "C8598",
+  "mpn": "B5819W SL",
+  "brand": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+  "desc": "1A 40V 600mV@1A 9A Independent SOD-123 Schottky Diodes ROHS"
+ },
+ {
+  "value": "WS2812B",
+  "refs": "D5,D6",
+  "n": 2,
+  "fp": "LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+  "lcsc": "C52941391",
+  "mpn": "WS2812B-B-V6",
+  "brand": "Worldsemi",
+  "desc": "Built-in power-on reset circuit、Built-in power-on reset circuit、Integr"
+ },
+ {
+  "value": "PWR (yesil)",
+  "refs": "D7",
+  "n": 1,
+  "fp": "LED_0805_2012Metric",
+  "lcsc": "C2297",
+  "mpn": "KT-0805G",
+  "brand": "Hubei KENTO Elec",
+  "desc": "-40℃~+85℃ 100mW 120° 2.6V~3.1V 430mcd 513nm~528nm 525nm 5mA Discrete D"
+ },
+ {
+  "value": "1N4148W",
+  "refs": "D8",
+  "n": 1,
+  "fp": "D_SOD-123",
+  "lcsc": "C81598",
+  "mpn": "1N4148W",
+  "brand": "ST(Semtech)",
+  "desc": "150mA 1A 1V@50mA 1uA@75V 400mW 4ns 75V Independent SOD-123 Switching D"
+ },
+ {
+  "value": "XT60PW-M (pil, 6S max)",
+  "refs": "J1",
+  "n": 1,
+  "fp": "AMASS_XT60PW-M_1x02_P7.20mm_Horizontal",
+  "lcsc": "C98732",
+  "mpn": "XT60PW-M",
+  "brand": "Changzhou Amass Elec",
+  "desc": "Horizontal plug Yellow - Power connector / plug connector ROHS"
+ },
+ {
+  "value": "10uH 10A",
+  "refs": "L1",
+  "n": 1,
+  "fp": "L_Changjiang_FXL1365",
+  "lcsc": "C2847583",
+  "mpn": "MDA1365-100M",
+  "brand": "KOHERelec",
+  "desc": "10A 10uH 13A 19.2mΩ Alloy integrated molding inductor ±20% SMD,13.5x12"
+ },
+ {
+  "value": "IPD053N06N",
+  "refs": "Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10",
+  "n": 10,
+  "fp": "TO-252-2",
+  "lcsc": "C536719",
+  "mpn": "IPD053N06N",
+  "brand": "Infineon Technologies",
+  "desc": "-55℃~+175℃ 1 N-channel 2.5nF 27nC@10V 3.3V 44pF 45A 5.3mΩ@10V 60V 83W "
+ },
+ {
+  "value": "MMBT3904",
+  "refs": "Q13",
+  "n": 1,
+  "fp": "SOT-23",
+  "lcsc": "C20526",
+  "mpn": "MMBT3904(RANGE:100-300)",
+  "brand": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+  "desc": "-55℃~+150℃ 1 NPN 100 100nA 200mA 200mW 300MHz 300mV 40V 6V NPN SOT-23 "
+ },
+ {
+  "value": "47k",
+  "refs": "R1",
+  "n": 1,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C17713",
+  "mpn": "0805W8F4702T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 125mW 150V 47kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip"
+ },
+ {
+  "value": "220k",
+  "refs": "R2",
+  "n": 1,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C17556",
+  "mpn": "0805W8F2203T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 125mW 150V 220kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chi"
+ },
+ {
+  "value": "100k",
+  "refs": "R3",
+  "n": 1,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C149504",
+  "mpn": "0805W8F1003T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 100kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chi"
+ },
+ {
+  "value": "10k",
+  "refs": "R4,R11,R12,R18,R19,R21,R25,R51,R55,R85",
+  "n": 10,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C17414",
+  "mpn": "0805W8F1002T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 10kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip"
+ },
+ {
+  "value": "523k",
+  "refs": "R5",
+  "n": 1,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C17742",
+  "mpn": "0805W8F5233T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 125mW 150V 523kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chi"
+ },
+ {
+  "value": "84.5k",
+  "refs": "R6",
+  "n": 1,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C2960703",
+  "mpn": "FRC0805F8452TS",
+  "brand": "FOJAN",
+  "desc": "-55℃~+155℃ 125mW 150V 84.5kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Ch"
+ },
+ {
+  "value": "162k",
+  "refs": "R7",
+  "n": 1,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C17486",
+  "mpn": "0805W8F1623T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 125mW 150V 162kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chi"
+ },
+ {
+  "value": "53.6k",
+  "refs": "R8",
+  "n": 1,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C5153984",
+  "mpn": "FRC0805F5362TS",
+  "brand": "FOJAN",
+  "desc": "-55℃~+155℃ 125mW 150V 53.6kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Ch"
+ },
+ {
+  "value": "10.2k",
+  "refs": "R9",
+  "n": 1,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C2933282",
+  "mpn": "FRC0805F1022TS",
+  "brand": "FOJAN",
+  "desc": "-55℃~+155℃ 10.2kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Ch"
+ },
+ {
+  "value": "13k",
+  "refs": "R10",
+  "n": 1,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C17455",
+  "mpn": "0805W8F1302T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 125mW 13kΩ 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip"
+ },
+ {
+  "value": "1k",
+  "refs": "R13,R17,R70,R71,R72,R73,R74",
+  "n": 7,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C17513",
+  "mpn": "0805W8F1001T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 125mW 150V 1kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip "
+ },
+ {
+  "value": "4.7k",
+  "refs": "R14,R15,R24,R54",
+  "n": 4,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C17673",
+  "mpn": "0805W8F4701T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 125mW 150V 4.7kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chi"
+ },
+ {
+  "value": "330",
+  "refs": "R16,R75,R76,R77",
+  "n": 4,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C17630",
+  "mpn": "0805W8F3300T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 125mW 150V 330Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip"
+ },
+ {
+  "value": "3.9k",
+  "refs": "R22,R52",
+  "n": 2,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C17614",
+  "mpn": "0805W8F3901T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 125mW 150V 3.9kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chi"
+ },
+ {
+  "value": "200k",
+  "refs": "R23,R53",
+  "n": 2,
+  "fp": "R_0805_2012Metric",
+  "lcsc": "C17539",
+  "mpn": "0805W8F2003T5E",
+  "brand": "UNI-ROYAL(Uniroyal Elec)",
+  "desc": "-55℃~+155℃ 125mW 150V 200kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chi"
+ },
+ {
+  "value": "3mR 2W",
+  "refs": "R26,R56",
+  "n": 2,
+  "fp": "R_2512_6332Metric",
+  "lcsc": "C154669",
+  "mpn": "LR2512-22R003F4",
+  "brand": "RALEC",
+  "desc": "2W 3mΩ Alloy Resistor SMD ±1% ±25ppm/℃ 2512 Current Sense Resistors / "
+ },
+ {
+  "value": "10k",
+  "refs": "RV1",
+  "n": 1,
+  "fp": "Potentiometer_Bourns_3296W_Vertical",
+  "lcsc": "C49190453",
+  "mpn": "3296W-1-103LF",
+  "brand": "jieerrui",
+  "desc": "10kΩ 28 500mW ±10% ±150ppm/℃ Plugin-3P,9.5x4.9mm Potentiometers, Varia"
+ },
+ {
+  "value": "ON/OFF",
+  "refs": "SW1",
+  "n": 1,
+  "fp": "SW_Slide_SPDT_Straight_CK_OS102011MS2Q",
+  "lcsc": "C22355741",
+  "mpn": "SS-12D00-G3",
+  "brand": "SOFNG",
+  "desc": "-35℃~+75℃ 3.9mm 7.2mm 8.8mm Black PC Pin Rectangular Columnar SPDT Thr"
+ },
+ {
+  "value": "BUTON",
+  "refs": "SW2",
+  "n": 1,
+  "fp": "SW_Push_1P1T_XKB_TS-1187A",
+  "lcsc": "C318884",
+  "mpn": "TS-1187A-B-A-B",
+  "brand": "XKB Connection",
+  "desc": "-30℃~+85℃ 1.5mm 1.6N 100,000 cycles 12V 5.1mm 5.1mm 50mA Gold No Round"
+ },
+ {
+  "value": "DRV8701ERGER",
+  "refs": "U1,U2",
+  "n": 2,
+  "fp": "Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm_ThermalVias",
+  "lcsc": "C90964",
+  "mpn": "DRV8701ERGER",
+  "brand": "Texas Instruments",
+  "desc": "-40℃~+125℃ 5.9V~45V Full-Bridge MOSFET Under Voltage Protection、Over C"
+ },
+ {
+  "value": "TPS54360BDDAR",
+  "refs": "U3",
+  "n": 1,
+  "fp": "TI_SO-PowerPAD-8_ThermalVias",
+  "lcsc": "C524806",
+  "mpn": "TPS54360BDDAR",
+  "brand": "Texas Instruments",
+  "desc": "-40℃~+150℃@(TJ) 1 146uA 2.5MHz 3.5A 4.5V~60V 800mV~58.8V Adjustable Bu"
+ },
+ {
+  "value": "AP2112K-3.3",
+  "refs": "U4",
+  "n": 1,
+  "fp": "SOT-23-5",
+  "lcsc": "C51118",
+  "mpn": "AP2112K-3.3TRG1",
+  "brand": "Diodes Incorporated",
+  "desc": "-40℃~+85℃@(Ta) 1 250mV@(600mA) 3.3V 50uVrms 55uA 600mA 65dB@(1kHz) 6V "
+ },
+ {
+  "value": "74AHCT1G125",
+  "refs": "U6",
+  "n": 1,
+  "fp": "SOT-23-5",
+  "lcsc": "C7484",
+  "mpn": "SN74AHCT1G125DBVR",
+  "brand": "Texas Instruments",
+  "desc": "-40℃~+125℃ 1 1 10uA 4.5V~5.5V 6.5ns@5V,15pF 74AHCT 8mA 8mA Output enab"
+ },
+ {
+  "value": "Aktif buzzer 5V",
+  "refs": "BZ1",
+  "n": 1,
+  "fp": "Buzzer_12x9.5RM7.6",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "470uF 50V",
+  "refs": "C2",
+  "n": 1,
+  "fp": "CP_Radial_D10.0mm_P5.00mm",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "470uF 50V",
+  "refs": "C3",
+  "n": 1,
+  "fp": "CP_Radial_D10.0mm_P5.00mm",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "MOTOR A",
+  "refs": "J2",
+  "n": 1,
+  "fp": "TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "MOTOR B",
+  "refs": "J3",
+  "n": 1,
+  "fp": "TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "S1 IO32 analog (ADC1)",
+  "refs": "J6",
+  "n": 1,
+  "fp": "PinHeader_1x03_P2.54mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "S2 IO25",
+  "refs": "J7",
+  "n": 1,
+  "fp": "PinHeader_1x03_P2.54mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "S3 IO26",
+  "refs": "J8",
+  "n": 1,
+  "fp": "PinHeader_1x03_P2.54mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "S4 IO27",
+  "refs": "J9",
+  "n": 1,
+  "fp": "PinHeader_1x03_P2.54mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "S5 IO14",
+  "refs": "J10",
+  "n": 1,
+  "fp": "PinHeader_1x03_P2.54mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "S6 IO12 SERVO/CIKIS",
+  "refs": "J11",
+  "n": 1,
+  "fp": "PinHeader_1x03_P2.54mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "I2C (GND,3V3,SDA,SCL)",
+  "refs": "J12",
+  "n": 1,
+  "fp": "PinHeader_1x04_P2.54mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "I2C (GND,3V3,SDA,SCL)",
+  "refs": "J13",
+  "n": 1,
+  "fp": "PinHeader_1x04_P2.54mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "UART2 (GND,5V,RX,TX)",
+  "refs": "J14",
+  "n": 1,
+  "fp": "PinHeader_1x04_P2.54mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "LED SERIT",
+  "refs": "J15",
+  "n": 1,
+  "fp": "PinHeader_1x03_P2.54mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "PORT BESLEME 5V|VS|3V3",
+  "refs": "JP1",
+  "n": 1,
+  "fp": "PinHeader_1x03_P2.54mm_Vertical",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ },
+ {
+  "value": "ESP32 DevKit V1 30-pin",
+  "refs": "U5",
+  "n": 1,
+  "fp": "ESP32_DevKit_V1_30pin_THT",
+  "lcsc": "",
+  "mpn": "",
+  "brand": "",
+  "desc": "THT"
+ }
+]

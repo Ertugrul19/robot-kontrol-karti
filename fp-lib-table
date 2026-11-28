@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "robot_kontrol_karti")(type "KiCad")(uri "${KIPRJMOD}/robot_kontrol_karti.pretty")(options "")(descr "Proje footprintleri"))
+)

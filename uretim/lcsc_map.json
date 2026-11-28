@@ -1,0 +1,166 @@
+{
+ "100nF|C_0805_2012Metric": {
+  "lcsc": "C49678",
+  "type": "base",
+  "stock": 19556829,
+  "desc": "100nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "100nF 50V|C_0805_2012Metric": {
+  "lcsc": "C49678",
+  "type": "base",
+  "stock": 19556829,
+  "desc": "100nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "100nF 50V X7R|C_0805_2012Metric": {
+  "lcsc": "C49678",
+  "type": "base",
+  "stock": 19556829,
+  "desc": "100nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "1uF|C_0805_2012Metric": {
+  "lcsc": "C28323",
+  "type": "base",
+  "desc": "1uF 50V X7R 0805 (elle: basic, 16V+ yeter)"
+ },
+ "1uF 16V|C_0805_2012Metric": {
+  "lcsc": "C28323",
+  "type": "base",
+  "desc": "1uF 50V X7R 0805 (elle: basic, 16V+ yeter)"
+ },
+ "1uF 50V|C_0805_2012Metric": {
+  "lcsc": "C28323",
+  "type": "base",
+  "stock": 3998444,
+  "desc": "1uF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "10nF|C_0805_2012Metric": {
+  "lcsc": "C1710",
+  "type": "?",
+  "desc": "10nF 50V X7R 0805 (asilionboard)"
+ },
+ "6.8nF|C_0805_2012Metric": {
+  "lcsc": "C1755",
+  "type": "expand",
+  "stock": 70809,
+  "desc": "50V 6.8nF X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "39pF|C_0805_2012Metric": {
+  "lcsc": "C107117",
+  "type": "expand",
+  "stock": 15943,
+  "desc": "39pF 50V NP0 ±5% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "2.2uF 50V|C_1206_3216Metric": {
+  "lcsc": "C50254",
+  "type": "base",
+  "stock": 320305,
+  "desc": "2.2uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "10uF 50V|C_1210_3225Metric": {
+  "lcsc": "C337485",
+  "type": "expand",
+  "stock": 191615,
+  "desc": "10uF 50V X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "47uF 10V|C_1210_3225Metric": {
+  "lcsc": "C77101",
+  "type": "expand",
+  "stock": 96950,
+  "desc": "16V 47uF X5R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "PWR (yesil)|LED_0805_2012Metric": {
+  "lcsc": "C2297",
+  "type": "?",
+  "desc": "green LED 0805 (asilionboard)"
+ },
+ "10k|R_0805_2012Metric": {
+  "lcsc": "C17414",
+  "type": "base",
+  "stock": 43190458,
+  "desc": "-55℃~+155℃ 10kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface "
+ },
+ "200k|R_0805_2012Metric": {
+  "lcsc": "C17539",
+  "type": "base",
+  "stock": 432648,
+  "desc": "-55℃~+155℃ 125mW 150V 200kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface"
+ },
+ "1k|R_0805_2012Metric": {
+  "lcsc": "C17513",
+  "type": "base",
+  "stock": 37651569,
+  "desc": "-55℃~+155℃ 125mW 150V 1kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface M"
+ },
+ "3.9k|R_0805_2012Metric": {
+  "lcsc": "C17614",
+  "type": "base",
+  "stock": 324265,
+  "desc": "-55℃~+155℃ 125mW 150V 3.9kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface"
+ },
+ "4.7k|R_0805_2012Metric": {
+  "lcsc": "C17673",
+  "type": "base",
+  "stock": 4955413,
+  "desc": "-55℃~+155℃ 125mW 150V 4.7kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface"
+ },
+ "220k|R_0805_2012Metric": {
+  "lcsc": "C17556",
+  "type": "base",
+  "stock": 400240,
+  "desc": "-55℃~+155℃ 125mW 150V 220kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface"
+ },
+ "10.2k|R_0805_2012Metric": {
+  "lcsc": "C2933282",
+  "type": "expand",
+  "stock": 131755,
+  "desc": "-55℃~+155℃ 10.2kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surfac"
+ },
+ "330|R_0805_2012Metric": {
+  "lcsc": "C17630",
+  "type": "base",
+  "stock": 1070602,
+  "desc": "-55℃~+155℃ 125mW 150V 330Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface "
+ },
+ "47k|R_0805_2012Metric": {
+  "lcsc": "C17713",
+  "type": "base",
+  "stock": 1126696,
+  "desc": "-55℃~+155℃ 125mW 150V 47kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface "
+ },
+ "13k|R_0805_2012Metric": {
+  "lcsc": "C17455",
+  "type": "expand",
+  "stock": 65620,
+  "desc": "-55℃~+155℃ 125mW 13kΩ 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface "
+ },
+ "84.5k|R_0805_2012Metric": {
+  "lcsc": "C2960703",
+  "type": "expand",
+  "stock": 24978,
+  "desc": "-55℃~+155℃ 125mW 150V 84.5kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surfac"
+ },
+ "53.6k|R_0805_2012Metric": {
+  "lcsc": "C5153984",
+  "type": "expand",
+  "stock": 71762,
+  "desc": "-55℃~+155℃ 125mW 150V 53.6kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surfac"
+ },
+ "100k|R_0805_2012Metric": {
+  "lcsc": "C149504",
+  "type": "base",
+  "stock": 2603206,
+  "desc": "-55℃~+155℃ 100kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface"
+ },
+ "523k|R_0805_2012Metric": {
+  "lcsc": "C17742",
+  "type": "expand",
+  "stock": 9292,
+  "desc": "-55℃~+155℃ 125mW 150V 523kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface"
+ },
+ "162k|R_0805_2012Metric": {
+  "lcsc": "C17486",
+  "type": "expand",
+  "stock": 18837,
+  "desc": "-55℃~+155℃ 125mW 150V 162kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface"
+ }
+}

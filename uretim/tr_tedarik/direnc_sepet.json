@@ -1,0 +1,112 @@
+[
+ {
+  "k": "C_470u",
+  "n": 4,
+  "id": "4122",
+  "name": "470uF 50V Kondansatör 10x20mm",
+  "price": 7.16,
+  "stock": 99999,
+  "available": true,
+  "url": "https://www.direnc.net/470uf50v",
+  "brand": "Lescon"
+ },
+ {
+  "k": "BZ_5V",
+  "n": 2,
+  "id": "538",
+  "name": "12mm Aktif Buzzer 5V - 12V - Devreli",
+  "price": 7.74,
+  "stock": 21226,
+  "available": true,
+  "url": "https://www.direnc.net/12mm-aktif-buzzer-5v-12v-devreli",
+  "brand": "Weidily"
+ },
+ {
+  "k": "HDR_M40",
+  "n": 2,
+  "id": "7761",
+  "name": "1x40 12mm Erkek Header",
+  "price": 4.28,
+  "stock": 2274,
+  "available": true,
+  "url": "https://www.direnc.net/1x40-12mm-erkek-header-1",
+  "brand": "DirencNet"
+ },
+ {
+  "k": "KLEMENS",
+  "n": 4,
+  "id": "3697",
+  "name": "2 Pin 0 No 5.08mm Yeşil Klemens",
+  "price": 2.83,
+  "stock": 99999,
+  "available": true,
+  "url": "https://www.direnc.net/0-numara-2li-klemens-1",
+  "brand": "Kaifeng / Jinkai"
+ },
+ {
+  "k": "C_2u2",
+  "n": 4,
+  "id": "12744",
+  "name": "2.2uF 50V 10% x7R 1206 SMD Kondansatör",
+  "price": 1.29,
+  "stock": 87,
+  "available": true,
+  "url": "https://www.direnc.net/1uf-25v-10-x7r-1206-smd-kondansator-12744",
+  "brand": "Samsung"
+ },
+ {
+  "k": "D_BZT12",
+  "n": 2,
+  "id": "13726",
+  "name": "12V 500mW ±5% SOD123 Zener Diyot",
+  "price": 1.36,
+  "stock": 99999,
+  "available": true,
+  "url": "https://www.direnc.net/12v-500mw-5-sod123-zener-diyot",
+  "brand": "Hottech"
+ },
+ {
+  "k": "D_B560C",
+  "n": 2,
+  "id": "17604",
+  "name": "B560C-13-F 5A 60V Schottky Diyot",
+  "price": 16.42,
+  "stock": 99999,
+  "available": true,
+  "url": "https://www.direnc.net/b560c-13-f-5a-60v-schottky-diyot",
+  "brand": "Diodes"
+ },
+ {
+  "k": "D_B5819",
+  "n": 2,
+  "id": "7215",
+  "name": "B5819W 1A 40V Schottky Diyot SMD",
+  "price": 2.45,
+  "stock": 7,
+  "available": true,
+  "url": "https://www.direnc.net/b5819w-1a-40v-silicon-signal-diode",
+  "brand": "Hottech"
+ },
+ {
+  "k": "D_4148",
+  "n": 2,
+  "id": "1253",
+  "name": "1N4148W-HT SMD Diyot - Hottech",
+  "price": 0.39,
+  "stock": 99999,
+  "available": true,
+  "url": "https://www.direnc.net/1n4148w-ht-smd-hottech-diyot",
+  "brand": "Hottech"
+ },
+ {
+  "k": "Q_3904",
+  "n": 2,
+  "id": "6963",
+  "name": "MMBT3904 Smd Npn Transistör Sot-23",
+  "price": 1.16,
+  "stock": 99999,
+  "available": true,
+  "url": "https://www.direnc.net/mmbt3904-smd-npn-transistor-sot-23",
+  "brand": "Onsemi"
+ }
+]
